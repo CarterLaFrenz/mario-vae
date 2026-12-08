@@ -1,0 +1,10 @@
+# VGLC data: anyone can clone it (see README)
+TheVGLC/
+
+# Rebuilt by data.py
+mario_windows.npz
+
+# Python / Mac junk
+__pycache__/
+*.pyc
+.DS_Store
